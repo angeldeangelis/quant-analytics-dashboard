@@ -1,0 +1,20 @@
+# --- DATABASE APARATUS (LOCAL ONLY) ---
+*.db
+*.db-journal
+*.db-wal
+
+# --- ENVIRONMENT & SECRETS ---
+.env
+.venv/
+env/
+ENV/
+
+# --- PYTHON INTERNAL INTERNALS ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# --- STREAMLIT RUNTIME GARBAGE ---
+.streamlit/
